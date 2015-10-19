@@ -5,7 +5,7 @@ Supplementary Information for Matsumae H *, Ishiwata R, Minamoto T, Ishida N, Og
 * [PDF] (https://github.com/mhiromi/cosopt/wiki/supp/Legends_for Supplementary Materials.pdf)
 
 ### Supplementary Figures
-* [Fig.S1](wiki/supp/FigS1.pdf)
+* [Fig.S1](https://github.com/mhiromi/cosopt/wiki/supp/FigS1.pdf)
 * [Fig.S2](https://github.com/mhiromi/cosopt/wiki/supp/FigS2.pdf)
 * [Fig.S3](https://github.com/mhiromi/cosopt/wiki/supp/FigS3.pdf)
 

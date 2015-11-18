@@ -1,4 +1,4 @@
-(last update: Oct 19, 2015)
+(last update: Nov 18, 2015)
 Supplementary Information for Matsumae H *, Ishiwata R, Minamoto T, Ishida N, Ogishima S, and Tanaka H. "Detection of periodic patterns in microarray data reveals novel oscillating transcripts of biological rhythms in _Ciona intestinalis_" ￼2015, Artificial Life and Robotics, doi:10.​1007/​s10015-015-0237-6
 
 ### Legends for Supplementary Materials
